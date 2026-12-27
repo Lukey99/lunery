@@ -1,33 +1,11 @@
-# Dépendances
 node_modules/
-
-# Builds
-dist/
-build/
-coverage/
+.next/
+.data/
+playwright-report/
+test-results/
+next-env.d.ts
 *.tsbuildinfo
-
-# Expo
-.expo/
-web-build/
-expo-env.d.ts
-.metro-health-check*
-
-# Variables d'environnement et secrets
-.env
-.env.*
+.env*
 !.env.example
-*.pem
-*.key
-*.p8
-*.p12
-*.jks
-*.mobileprovision
-
-# Logs
-*.log
-
-# Système et éditeurs
+.vercel/
 .DS_Store
-.idea/
-.vscode/
