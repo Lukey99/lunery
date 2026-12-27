@@ -13,6 +13,6 @@ L'URL de l'API est définie dans `services/apiClient.ts` (`http://localhost:3000
 
 ## Branches
 
-- `master` : version stable
+- `main` : version stable
 - `develop` : intégration des développements en cours
 - `feature/<nom>` : une branche par fonctionnalité, créée depuis `develop`
